@@ -1,7 +1,8 @@
-# Nombre del estudiante: Juan David Alvarez V
+# Nombre del estudiante: Juan David Alvarez Valderrama
 # Grupo:213022A_2202
 # Programa: Fundamentos de Programación
 # Código Fuente: autoría propia
+# profesor: victor fernando canon rodriguez
 
 
 
